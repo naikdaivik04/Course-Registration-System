@@ -12,7 +12,7 @@ const app = express();
 const PORT = 3000;
 
 /* ------------------ MONGODB ATLAS CONNECTION ------------------ */
-const mongoURI = 'mongodb://127.0.0.1:27017/studentDB';
+const mongoURI = 'mongodb+srv://daiviknaik23_db_user:daiviknaik23@cluster0.jmfwnio.mongodb.net/studentDB?retryWrites=true&w=majority&appName=Cluster0';
 
 mongoose.connect(mongoURI)
   .then(() => console.log('Connected to MongoDB Atlas'))
